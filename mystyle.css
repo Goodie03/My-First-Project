@@ -1,0 +1,14 @@
+body{background-color: lightblue;opacity: 0.8;font-size: 100%;}
+h1 {color: navy;margin-left: 20px; text-transform: uppercase;text-indent: 60px;letter-spacing: -2px;text-shadow: 2px 2px red;}
+h1{background-color: rgb(225, 99, 71);font-size: 2.5em;}
+h2{background-color: #ff6347;text-align: right;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;font-style: oblique;font-variant: small-caps;font-size:medium;}
+h3{background-color: hsl(9, 100%, 64%);color: aqua;text-align: left;
+text-decoration: underline red double 5px;font-size: 1.875em;}
+h4{border: 2px solid tomato; color: green;text-align: center;
+text-decoration: underline red double;word-spacing: 3px;
+text-shadow: 2px 2px 5px red;}
+h1{margin: left 20px; border-style:outset; border-width:15px 4px 10px 4px;
+border-color:pink lightpink yellow yellowgreen;border-style:solid;
+border-radius:10px;padding:50px 30px 50px 80px; margin: 0px 10px 0px 10px;outline:auto; outline-style: dashed;outline-width:medium;outline-color:red;outline-offset:3px;}
+body{background-image:url(Fish.jpg);background-position:no repeat;
+background-position:right top; background-attachment:scroll;} 
